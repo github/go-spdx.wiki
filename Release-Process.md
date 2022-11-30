@@ -27,7 +27,7 @@ View generated documentation at: http://localhost:6060/pkg/github.com/github/spd
     2. Set title (e.g. Release v0.2.0)
     3. Write release notes including sections: ([example](https://github.com/github/spdx-expression/releases/tag/v0.2.0))
         1. Overview - brief description of the primary change(s)
-        2. Require Action for Upgrading - list any steps that are required to update to this version
+        2. Required Actions for Upgrading - list any steps that are required to update to this version
         3. Details - include a subsection with a description, examples, and other details for each change that impacts usage or functioning
         4. What's Changed - simple list of major changes and link to diff from previous release to this release
 
