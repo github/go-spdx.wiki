@@ -33,3 +33,11 @@ View generated documentation at: http://localhost:6060/pkg/github.com/github/spd
 
 #### 4. Release to go packages
 
+When the release is published, `pkg.go.dev` automatically finds the new version.  There is a delay, but it will happen.
+
+#### 5. Update README
+
+* if changes impact behavior, update README to reflect this
+* update the Go Reference badge to point to the new version
+
+_NOTE: Until `pkg.go.dev` picks up the new version, the badge will get a message that it doesn't exist.  You may have the option to request the newer version._
