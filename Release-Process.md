@@ -12,8 +12,6 @@ Generate package-level documentation:
 ```sh
 go doc ./spdxexp
 ```
-
-View generated documentation at: http://localhost:6060/pkg/github.com/github/spdx-expression/spdxexp
     
 ### 3. [Draft a new release](https://github.com/github/spdx-expression/releases/new)
 
