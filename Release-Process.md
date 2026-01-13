@@ -5,18 +5,12 @@ go mod tidy
 ```
 
 
-### 2. Generate documentation to be sure it is correct
+### 2. Generate Go documentation to be sure it is correct
 
-May have to install godoc first:
-
-```sh
-go get golang.org/x/tools/cmd/godoc
-```
-
-Generate documentation:
+Generate package-level documentation:
 
 ```sh
-godoc -http=:6060 &
+go doc ./spdxexp
 ```
 
 View generated documentation at: http://localhost:6060/pkg/github.com/github/spdx-expression/spdxexp
